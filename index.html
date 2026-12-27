@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CareGap: fund the one treatment a waiting pet is missing</title>
+<meta name="description" content="Pay for a specific vaccination, deworming or neutering. The clinic is paid after the work is done.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo-bar"><span><b>Demo.</b> Payments are simulated and no money moves. The pets come from an old PetFinder.my dataset and are not waiting today.</span> <button type="button" class="link" id="reset">Start over</button></p>
+<header class="top"><a class="brand" href="#/">Care<span>Gap</span></a>
+<nav aria-label="Main"><a href="#/">Fund a pet</a><a href="#/gifts">My gifts</a><a href="#/rescuer">Rescuers</a><a href="#/clinic">Clinics</a><a href="#/sponsor">Sponsors</a><a href="#/how">How it works</a></nav></header>
+<main id="main" tabindex="-1"><noscript>CareGap needs JavaScript, because the model runs in your browser.</noscript></main>
+<dialog id="pay" aria-labelledby="pay-title"></dialog>
+<div id="say" role="status" aria-live="polite"></div>
+<footer>Pet listings and photos: PetFinder.my Adoption Prediction dataset. Prices: SPCA Selangor, December 2026. CareGap is a competition demo and is not run by either organisation.</footer>
+<script src="model.js"></script><script src="pets.js"></script><script src="core.js"></script><script src="app.js"></script>
+</body>
+</html>
