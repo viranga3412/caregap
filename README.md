@@ -14,7 +14,7 @@ This is a demo for the [PetFinder.my AI Fur Good](https://www.kaggle.com/competi
 4. The rescuer gets a single-use voucher, never cash.
 5. The clinic treats the pet, confirms it, and is paid.
 
-CareGap does not claim that a treatment leads to a faster adoption. The data shows no clear effect for vaccination or deworming.
+CareGap does not claim that a treatment leads to a faster adoption. The data shows no clear effect for vaccination, and only a small link for deworming that is not proof of a cause.
 
 ## The model
 
